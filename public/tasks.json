@@ -1,0 +1,30 @@
+[
+  {
+    "id": "task-1001",
+    "title": "Finalize onboarding checklist",
+    "description": "Review the checklist content with HR and add the missing compliance tasks.",
+    "status": "Pending",
+    "dueDate": "2026-03-14"
+  },
+  {
+    "id": "task-1002",
+    "title": "Prepare sprint review demo",
+    "description": "Collect screenshots, summarize completed work, and confirm presenter notes.",
+    "status": "In Progress",
+    "dueDate": "2026-03-12"
+  },
+  {
+    "id": "task-1003",
+    "title": "Archive completed support tickets",
+    "description": "Close resolved items from the February queue and verify the audit labels.",
+    "status": "Completed",
+    "dueDate": "2026-03-09"
+  },
+  {
+    "id": "task-1004",
+    "title": "Update release readiness tracker",
+    "description": "Confirm blockers, owners, and sign-off dates before the next deployment window.",
+    "status": "Pending",
+    "dueDate": "2026-03-18"
+  }
+]
